@@ -5,7 +5,7 @@ name: PingMe Auto Checkin
 
 on:
   schedule:
-    - cron: '17 0,4,12,15,18,23 * * *'
+    - cron: '20 0,4,12,15,18,23 * * *'
   workflow_dispatch:
 jobs:
   workflow-keepalive:
